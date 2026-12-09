@@ -275,14 +275,14 @@ For evaluation, point `CHECKPOINT_PATH` to a compatible model state dictionary. 
 If you use this work in your research, please cite:
 
 ```bibtex
-@article{shyam2026multilevel,
-  author  = {Shyam, Satirtha Paul and Fattah, Shaikh Anowarul and Saquib, Mohammad},
-  title   = {A Multi-Level Probabilistic Deep Learning Network Augmented With Normalizing Flow for Ambiguous Medical Image Segmentation},
-  journal = {IEEE Access},
-  year    = {2026},
-  volume  = {14},
-  pages   = {4063--4079},
-  doi     = {10.1109/ACCESS.2025.3650056}
+@article{shyam2025multi,
+  title={A Multi-Level Probabilistic Deep Learning Network Augmented With Normalizing Flow for Ambiguous Medical Image Segmentation},
+  author={Shyam, Satirtha Paul and Fattah, Shaikh Anowarul and Saquib, Mohammad},
+  journal={IEEE Access},
+  volume={14},
+  pages={4063--4079},
+  year={2025},
+  publisher={IEEE}
 }
 ```
 
